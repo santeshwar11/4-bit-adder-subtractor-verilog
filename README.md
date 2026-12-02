@@ -52,13 +52,12 @@ The testbench checks all 512 input combinations (16 values of `A` x 16 values of
 ## Results
 
 ### Simulation waveform
-
-
-### Console output
+https://github.com/santeshwar11/4-bit-adder-subtractor-verilog/blob/main/Screenshot%202026-11-21%20153520.png
 
 
 ### Elaborated schematic
 The schematic shows the four chained full adders, the XOR gates that invert `B` when `sub = 1`, and the XOR gate that produces `overflow`.
+
 
 
 ## Tools
