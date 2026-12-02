@@ -52,15 +52,14 @@ The testbench checks all 512 input combinations (16 values of `A` x 16 values of
 ## Results
 
 ### Simulation waveform
-![Simulation waveform](docs/waveform.png)
+
 
 ### Console output
-![Console output showing PASS](docs/console_output.png)
+
 
 ### Elaborated schematic
 The schematic shows the four chained full adders, the XOR gates that invert `B` when `sub = 1`, and the XOR gate that produces `overflow`.
 
-![Elaborated schematic](docs/schematic.png)
 
 ## Tools
 
