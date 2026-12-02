@@ -57,6 +57,7 @@ https://github.com/santeshwar11/4-bit-adder-subtractor-verilog/blob/main/Screens
 
 ### Elaborated schematic
 The schematic shows the four chained full adders, the XOR gates that invert `B` when `sub = 1`, and the XOR gate that produces `overflow`.
+https://github.com/santeshwar11/4-bit-adder-subtractor-verilog/blob/main/Screenshot%202026-11-21%20153615.png
 
 
 
